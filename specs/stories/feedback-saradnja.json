@@ -1,0 +1,10 @@
+{ "id": "feedback-saradnja", "bg": "navy", "title": "Utisci klijenta", "crownWord": "klijenta", "crownGap": 0.75, "crownOver": 0.2, "footer": false,
+  "card": [
+    { "src": "assets/feedback/00-zaglavlje.jpg", "full": true },
+    { "src": "assets/feedback/01-pitanje.jpg", "trim": true },
+    { "src": "assets/feedback/01-odgovor.jpg", "field": true, "trim": true },
+    { "src": "assets/feedback/02-pitanje.jpg", "trim": true },
+    { "src": "assets/feedback/02-odgovor.jpg", "field": true, "trim": true },
+    { "src": "assets/feedback/03-pitanje.jpg", "trim": true },
+    { "src": "assets/feedback/03-odgovor.jpg", "field": true, "trim": true }
+  ] }

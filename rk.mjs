@@ -9,6 +9,7 @@ import { save, renderPng, dataUri, esc } from './lib/render.mjs';
 import { highlightSvg } from './lib/templates/highlight.mjs';
 import { reelsSvg, carouselSvgs, lint } from './lib/templates/social.mjs';
 import { splitSvgs, splitLintItems } from './lib/templates/split.mjs';
+import { storySvg } from './lib/templates/story.mjs';
 
 function specFile(arg, folder) {
   if (!arg) throw new Error('Navedi spec fajl, npr. specs/' + folder + '/primer.json');
@@ -111,6 +112,7 @@ Routine King Studio
   RK_SET=<set> node rk.mjs preview     drugi set iz specs/<set>.json -> output/<set>
   node rk.mjs reels <spec>              reels cover iz specs/reels/<spec>.json -> output/reels
   node rk.mjs carousel <spec>           karusel iz specs/carousels/<spec>.json -> output/carousels/<id>
+  node rk.mjs story <spec>              IG story sa snimcima ekrana u kartici iz specs/stories/<spec>.json -> output/stories
   node rk.mjs split <spec>             split-screen karusel (levo bez rutine, desno rutina) iz specs/carousels/<spec>.json
   node rk.mjs poses                     pregled stick poza za split karusel -> output/_proba/stick-poze.png
   node rk.mjs crowns                    pregled kandidata za krunu iz brand/crowns-candidates -> output/_proba/krune-kandidati.png
@@ -139,6 +141,17 @@ switch (cmd) {
     save(f, reelsSvg(spec));
     console.log('Reels cover:', f);
     sheet([f], path.join(OUT, 'reels', `_pregled-${spec.id}.png`), { thumbW: 420, guides: { W: 1080, H: 1920, safeH: 1440 } });
+    break;
+  }
+  case 'story': {
+    const spec = specFile(args[0], 'stories');
+    warnLint(spec);
+    const f = path.join(OUT, 'stories', `${spec.id}.png`);
+    const { svg, k } = storySvg(spec);
+    save(f, svg);
+    console.log(`Story: ${f} (razmera snimaka ${k.toFixed(2)})`);
+    // pregled: linije = zone koje pokriva Instagram (gore profil, dole polje za odgovor)
+    sheet([f], path.join(OUT, 'stories', `_pregled-${spec.id}.png`), { thumbW: 540, guides: { W: 1080, H: 1920, safeH: 1420 } });
     break;
   }
   case 'carousel': {

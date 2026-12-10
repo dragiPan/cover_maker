@@ -18,6 +18,7 @@ Vlasnik pise na srpskom (latinica, ekavica); odgovaraj tako.
 | `node rk.mjs try '[{...},{...}]'` ili `'{"layers":[{"icon":"lucide:x"},{"crown":{"ax":12,"ay":1,"rot":0,"s":0.09}}]}'` | brza proba; niz = varijante jedna pored druge u `output/_proba/_pregled-proba.png` |
 | `node rk.mjs icons <rec>` / `node rk.mjs icon lucide:user` | pretraga ikonica / doslovni SVG (za tacku krune) |
 | `node rk.mjs reels <ime>` | `specs/reels/<ime>.json` -> `output/reels/` + pregled sa sigurnom zonom 1080x1440 |
+| `node rk.mjs story <ime>` | IG story 1080x1920 sa snimcima ekrana u krem kartici: `specs/stories/<ime>.json` -> `output/stories/` + pregled (linije = zone koje pokriva IG, po 250 px gore i dole); sablon `lib/templates/story.mjs` |
 | `node rk.mjs split <ime>` | split-screen (comparison) karusel: `specs/carousels/<ime>.json` -> `output/carousels/<id>/`; sablon `lib/templates/split.mjs` |
 | `node rk.mjs poses` | pregled svih stick poza (`lib/stick.mjs`) -> `output/_proba/stick-poze.png` |
 | `node rk.mjs carousel <ime>` | `specs/carousels/<ime>.json` -> `output/carousels/<id>/01.png...` + `_pregled.png` |
@@ -32,6 +33,9 @@ Vlasnik pise na srpskom (latinica, ekavica); odgovaraj tako.
 - svi highlightovi imaju istu razmeru (20 px/jedinici => linija 30 px); sadrzaj se automatski centrira; izvestaj proverava krug 700 px i duzinu imena (<=12)
 
 **Reels**: `{id, bg:"navy"|"cream", label?, title, subtitle?, crown?:false, handle?:false, images?:[{src}] (naslov gore + panel sa slikom, pozadina sa krunama; npr. `specs/reels/zasto-routine-king.json`), photo?, textPosition?:"bottom|center|top", overlay?:"full", photoFocus?:["Min|Mid|Max","Min|Mid|Max"], offsetY?}`
+**Story** (`specs/stories/feedback-saradnja.json`): `{id, bg?, label?, title?, crownWord?, crownGap?, crownOver?, subtitle?, cardBg?:"cream"|"white", scale?, footer?:false, pattern?, card:[{src, full?, field?, trim?, gap?}]}`
+- Snimci ekrana (npr. feedback klijenta iz upitnika) slozeni jedan ispod drugog u krem kartici (radius 12), svi u ISTOJ razmeri (najsiri popunjava karticu). `full` = zaglavlje forme preko cele sirine; `field` = belo polje sa `line` ivicom (odgovor); `trim` = isecanje na tekst (otpadaju prazan prostor i ivice celija sa snimka). Naslov sa krunom gore (`crownWord:"klijenta"` = kruna visi na prvom slovu te reci, `crownGap` = dodatni razmak ispred te reci u delovima velicine slova, podrazumevano 0.25, feedback story 0.75 po zelji vlasnika; `crownOver` = deo krune koji visi preko leve ivice slova, 0-0.5, podrazumevano 0.4; feedback story 0.2 = kruna sedi na „k“, vlasnik 10. 12. 2026; radi i u reels/karusel naslovima), podnozje kruna + „Routine King“ iznad IG polja za odgovor (`footer:false` ga iskljucuje; feedback story ga nema po zelji vlasnika 10. 12. 2026). Snimci: `assets/feedback/` (originali u `originali/`).
+- **Novi utisci klijenta (vlasnik odobrio 10. 12. 2026, uvek ovako):** kopiraj `specs/stories/feedback-saradnja.json` u novi spec i zameni samo snimke (`assets/feedback-<ime>/`, originali u `originali/`). Ostaje: navy + krune, naslov „Utisci klijenta“, `crownWord:"klijenta"`, `crownGap:0.75`, `crownOver:0.2` (kruna na „k“, za nijansu levo), `footer:false` (bez „Routine King“ dole), zaglavlje forme `full`, pitanja `trim`, odgovori `field`+`trim`.
 **Karusel**: `{id, bg, alternate?, numbers?:false, filePrefix?:"slajd-", slides:[{kind?:"cover|text|end", bg?, label?, title, subtitle?, text?, items?:[], photo?, top?, images?:[{src?, label?, fit?:"bottom|contain", placeholder?}], crownStyle?, crownW?, titleMax?}]}`
 - `images`: paneli sa slikama u slajdu (JPG/PNG). `cover` (podrazumevano) = originalna fotografija sa svojom pozadinom, uspravan panel (`aspect` 0.78), `focus` Min/Mid/Max (podrazumevano Min = glava u kadru); `contain` = snimak ekrana; `bottom` = isecak osobe (vlasnik NE zeli isecanje svojih fotografija); bez `src` (ili fajl ne postoji) => isprekidan placeholder "NEDOSTAJE: ...". Isecak osobe (samo ako vlasnik trazi): `python tools/izrez.py <slika> <izlaz.png>`.
 - Karusel podrazumevano: pozadina sa ponavljanom krunom po uzoru na `assets/reference/wa-pozadina-*.png` (`pattern:"fine"` = sitnije/blaze krune) (kruna 64 px, 230 x 190 px, naizmenicni redovi; krem: `line` 37%, navy: `navy-light` 60%; `pattern:false` iskljucuje), podnozje kruna + „Routine King“ u centru (`footer:"handle"` = stari: broj slajda + @coach_dragi), BEZ crtice ispod naslova (vlasnik: „previse providno da je Claude dizajn“).
@@ -47,11 +51,11 @@ Vlasnik pise na srpskom (latinica, ekavica); odgovaraj tako.
 Routine King Design.md   jedini izvor istine za dizajn (ostaje u korenu)
 CLAUDE.md                ovo uputstvo
 rk.mjs, package.json     CLI alat
-lib/                     kod: brand.mjs (boje, kruna), icons.mjs (lucide, tabler, tabler-filled), stick.mjs (stick figure za split), render.mjs, templates/ (highlight, social = reels + karusel)
+lib/                     kod: brand.mjs (boje, kruna), icons.mjs (lucide, tabler, tabler-filled), stick.mjs (stick figure za split), render.mjs, templates/ (highlight, social = reels + karusel, split, story)
 tools/                   pomocni alati: profilna.py, izrez.py, ai_paths.py, eps_shapes.mjs, models/ (YuNet lice)
 brand/                   tokens.json, routine-king-kruna.svg (kanonska), fonts/, icons/ (lokalna biblioteka + LICENSE),
                          figures/ (klijent lik), crowns-candidates/ (16 kandidata + stara kruna), archive/
-specs/                   ulazi: highlights.json, carousels/*.json, reels/*.json (primer-* su sabloni za kopiranje)
+specs/                   ulazi: highlights.json, carousels/*.json, reels/*.json, stories/*.json (primer-* su sabloni za kopiranje)
 assets/                  SIROVI MATERIJALI OD VLASNIKA (nikad ne brisati)
   paketi/krune/          OL06ZE0.jpg + OL06ZE1.eps (paket 16 kruna; kruna 4 = kanonska)
   paketi/figure/         6691669.ai/.eps/.jpg (piktogrami; izvor lika Klijenti)
