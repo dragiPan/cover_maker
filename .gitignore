@@ -1,0 +1,20 @@
+# zavisnosti
+node_modules/
+
+# renderovano (sve se moze ponovo izrenderovati)
+output/
+
+# sirovi materijali od vlasnika: privatno (fotke, klijenti, kupljeni paketi)
+assets/
+*.mp4
+*.mov
+WhatsApp Image*
+
+# python / sistem
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
+.env

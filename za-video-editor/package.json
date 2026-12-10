@@ -1,0 +1,9 @@
+{
+  "name": "routine-king-video",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "opentype.js": "^2.0.0"
+  }
+}

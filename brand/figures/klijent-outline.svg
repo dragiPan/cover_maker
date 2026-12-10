@@ -1,0 +1,8 @@
+<!-- Linijska verzija lika iz assets/6691669.ai: iste proporcije visine, glave i polozaja ruku/nogu; razmaci prilagodjeni liniji 1.5. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 67.8 165" data-stroke="1">
+  <circle cx="33.9" cy="18.16" r="12.26"/>
+  <path d="M4.5 93.65V54Q4.5 45.68 13 45.68H54.8Q63.3 45.68 63.3 54V93.65"/>
+  <path d="M24.09 45.68V159.01000000000002"/>
+  <path d="M43.7 45.68V159.01000000000002"/>
+  <path d="M24.09 103.81H43.7"/>
+</svg>

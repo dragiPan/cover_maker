@@ -1,0 +1,25 @@
+{
+  "id": "case-study",
+  "_info": "Licni case study vlasnika. Prica (vlasnikova naracija, 28. 10. 2026): debeo veci deo zivota (90 kg) -> ekstrem, naglo smrsao bez misica (74 kg) -> krenuo od onoga sto mu odgovara: jeo sta voli, ali trenirao (kilaza se vratila sa misicima) -> belezenje kao prvi bolji korak koji nije ekstrem -> 1% bolje i domino efekat -> komentari 'zasto to radis' -> sad 77 kg sa misicima -> 'sada je vreme za tvoj put'. Bez pominjanja broja godina. Prvi slajd 'Moj put', poslednji se nadovezuje: 'tvoj put, tvoj tempo'.",
+  "bg": "cream",
+  "filePrefix": "slajd-",
+  "slides": [
+    { "kind": "cover", "bg": "navy", "title": "Moj put:\n90 kg → 77 kg", "titleMax": 110,
+      "images": [ { "src": "assets/case-study/start-90kg.jpg", "label": "Pre" }, { "src": "assets/case-study/sada-stojeca.jpg", "label": "Sada" } ] },
+    { "title": "Bio sam debeo veći deo života.", "text": "A kad ne znaš za bolje, uletiš u ekstreme.",
+      "images": [ { "src": "assets/case-study/start-90kg.jpg", "label": "90 kg" } ] },
+    { "title": "Smršao sam naglo. I pogrešno.", "text": "Bez mišića, iscrpljen i mršav. Tada sam shvatio da ekstremi ne vode nikuda.",
+      "images": [ { "src": "assets/case-study/ekstrem-74kg.jpg", "label": "74 kg" } ] },
+    { "title": "Krenuo sam od onoga što mogu.", "text": "Jeo sam i dalje ono što volim, ali sam počeo da treniram. Kilaža se vratila, ali ovog puta sa mišićima.",
+      "images": [ { "src": "assets/case-study/vracena-kilaza.jpg" } ] },
+    { "title": "Onda sam samo počeo da beležim.", "text": "Trening, kilaže, ishranu. Bio je to prvi bolji korak koji nije ekstrem: i dalje sam jeo dosta, izlazio i ostajao do kasno.",
+      "images": [ { "src": "assets/case-study/snimak-notes.jpg", "fit": "contain" }, { "src": "assets/case-study/snimak-myfitnesspal.jpg", "fit": "contain" }, { "src": "assets/case-study/snimak-vaga.jpg", "fit": "contain" } ] },
+    { "title": "1% bolje, ne 100% odjednom.", "text": "Brojevi su mi svaki put pokazali jednu malu promenu koju mogu da održim. Svaka je povukla sledeću, i napredak je postajao sve lakši." },
+    { "title": "„Zašto to radiš?“", "text": "„I dalje izgledaš debelo.“ To sam slušao često. Nisam mario, jer sam imao veći cilj.",
+      "images": [ { "src": "assets/case-study/teretana-deblji.jpg" } ] },
+    { "title": "Sad: 77 kg sa mišićima.", "text": "Stigao sam kroz male rutine koje su mi odgovarale u tom trenutku, a ne kroz ogromna odricanja.",
+      "images": [ { "src": "assets/case-study/sada-fleks.jpg", "label": "77 kg", "focus": "Mid" } ] },
+    { "kind": "end", "bg": "navy", "crownStyle": "straight", "crownW": 220, "title": "Sada je vreme za tvoj put, tvojim tempom.", "titleMax": 96,
+      "subtitle": "Napiši RUTINA u DM ili komentar, da ti pokažem kako i ti rutinski ostvaruješ svoje zdravstvene ciljeve." }
+  ]
+}

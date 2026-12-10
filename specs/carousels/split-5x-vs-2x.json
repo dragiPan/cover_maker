@@ -1,0 +1,427 @@
+{
+  "id": "split-5x-vs-2x",
+  "_info": "Comparison (split screen, Marketing Call sa Svenom). Slajd 1 = pitanje publici (navy, bez figura; naslov blok VELIKIH slova, *red* = zlatno), pa jedna nedelja od nedelje uvece (priprema) do sledece nedelje (rezultat). Levo 5x nedeljno pa odustane (belo, navy figura bez krune, zlatni rekviziti), desno 2x nedeljno i traje (navy, zlatna figura sa krunom, krem rekviziti). \"Rutina\" se uvek istice (Playfair 800). Komanda: node rk.mjs split split-5x-vs-2x; poze: node rk.mjs poses. Scena 28 x 24, pod y 22.5. Slojevi: {stick:{pose,x,floor?|y?,flip?,face?,anger?,aura?,belly?,sweat?,crown?:false,hold?}}, {prop:sofa|table|chair|bowl|barbell,x,w}, {icon:tabler-filled:*,x,y,scale}. label = dan (krupno), title = recenica. result = USPEŠNO/NEUSPEŠNO. week: 1 trening (kvacica), 0 slobodno, x propusten.",
+  "filePrefix": "slajd-",
+  "left": "white",
+  "right": "navy",
+  "slides": [
+    {
+      "kind": "cover",
+      "bg": "navy",
+      "title": "Zašto odustaješ od treninga i ishrane?",
+      "typo": [
+        {
+          "text": "Zašto",
+          "size": 104,
+          "crown": true
+        },
+        {
+          "text": "odustaješ",
+          "size": 158,
+          "gold": true
+        },
+        {
+          "text": "od treninga",
+          "size": 82,
+          "align": 1,
+          "gap": 34
+        },
+        {
+          "text": "i ishrane?",
+          "size": 160
+        },
+        {
+          "note": "Rešenje je prostije nego što misliš.",
+          "gap": 72
+        }
+      ]
+    },
+    {
+      "label": "Nedelja priprema",
+      "left": {
+        "tag": "5x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "powerup",
+              "x": 14,
+              "face": "shout",
+              "aura": true
+            }
+          }
+        ],
+        "text": "Kreće punom snagom.",
+        "sub": "\"Od sutra trening skoro svaki dan i stroga dijeta!\""
+      },
+      "right": {
+        "tag": "2x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "plan",
+              "x": 14,
+              "face": "smile",
+              "hold": [
+                {
+                  "icon": "tabler-filled:clipboard-list",
+                  "at": "L",
+                  "s": 0.3,
+                  "dx": 1
+                },
+                {
+                  "icon": "tabler-filled:pencil",
+                  "at": "R",
+                  "s": 0.2,
+                  "dx": 0.5,
+                  "dy": -0.7,
+                  "color": "fg"
+                }
+              ]
+            }
+          }
+        ],
+        "text": "Pravi rutinu za nedelju.",
+        "sub": "Kreće od onoga što zna da može."
+      }
+    },
+    {
+      "label": "Ponedeljak",
+      "left": {
+        "tag": "5x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "squat",
+              "x": 14,
+              "face": "grin",
+              "hold": {
+                "bar": true,
+                "at": "both"
+              }
+            }
+          }
+        ],
+        "text": "Prvi trening.",
+        "sub": "Vozi ga motivacija."
+      },
+      "right": {
+        "tag": "2x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "squat",
+              "x": 14,
+              "face": "smile",
+              "hold": {
+                "bar": true,
+                "at": "both"
+              }
+            }
+          }
+        ],
+        "text": "Prvi trening.",
+        "sub": "Po planu, bez žurbe."
+      }
+    },
+    {
+      "label": "Utorak",
+      "left": {
+        "tag": "5x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "tired",
+              "x": 14,
+              "face": "grit",
+              "sweat": true,
+              "hold": {
+                "bar": true,
+                "at": "both"
+              }
+            }
+          }
+        ],
+        "text": "Drugi trening zaredom.",
+        "sub": "Sve boli, jedva diže."
+      },
+      "right": {
+        "tag": "2x nedeljno",
+        "scene": [
+          {
+            "prop": "sofa",
+            "x": 2.5,
+            "w": 23.5
+          },
+          {
+            "stick": {
+              "pose": "lie",
+              "x": 16,
+              "floor": 17.7,
+              "face": "smile"
+            }
+          }
+        ],
+        "text": "Dan odmora.",
+        "sub": "Telo se oporavlja."
+      }
+    },
+    {
+      "label": "Sreda",
+      "left": {
+        "tag": "5x nedeljno",
+        "scene": [
+          {
+            "prop": "barbell",
+            "x": 19,
+            "w": 13
+          },
+          {
+            "stick": {
+              "pose": "hips",
+              "x": 8,
+              "face": "frown",
+              "anger": true
+            }
+          }
+        ],
+        "text": "Umor i nervoza.",
+        "sub": "\"Ma danas mi se ne da!\""
+      },
+      "right": {
+        "tag": "2x nedeljno",
+        "scene": [
+          {
+            "prop": "chair",
+            "x": 5.5
+          },
+          {
+            "stick": {
+              "pose": "eat",
+              "x": 8,
+              "face": "smile"
+            }
+          },
+          {
+            "prop": "table",
+            "x": 13,
+            "w": 10,
+            "h": 8
+          },
+          {
+            "prop": "bowl",
+            "x": 17.5,
+            "y": 14.5,
+            "w": 4.4
+          }
+        ],
+        "text": "Nema treninga,",
+        "sub": "ali ishrana je po planu."
+      }
+    },
+    {
+      "label": "Četvrtak",
+      "left": {
+        "tag": "5x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "snack",
+              "x": 14,
+              "face": "flat",
+              "hold": {
+                "icon": "tabler-filled:pizza",
+                "at": "R",
+                "s": 0.32,
+                "dx": 0.8,
+                "dy": -0.4,
+                "rot": -30
+              }
+            }
+          }
+        ],
+        "text": "Pala je i ishrana.",
+        "sub": "\"Ionako sam sve upropastio.\""
+      },
+      "right": {
+        "tag": "2x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "wave",
+              "x": 5,
+              "crown": false,
+              "flip": true,
+              "face": "grin"
+            }
+          },
+          {
+            "stick": {
+              "pose": "stand",
+              "x": 14,
+              "face": "grin"
+            }
+          },
+          {
+            "stick": {
+              "pose": "wave",
+              "x": 23,
+              "crown": false,
+              "face": "grin"
+            }
+          }
+        ],
+        "text": "Ima vremena",
+        "sub": "za porodicu i prijatelje."
+      }
+    },
+    {
+      "label": "Petak",
+      "left": {
+        "tag": "5x nedeljno",
+        "scene": [
+          {
+            "prop": "sofa",
+            "x": 2.5,
+            "w": 23.5
+          },
+          {
+            "stick": {
+              "pose": "lie",
+              "x": 16,
+              "floor": 17.7,
+              "face": "flat"
+            }
+          }
+        ],
+        "text": "Trening je zaboravljen."
+      },
+      "right": {
+        "tag": "2x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "squat",
+              "x": 14,
+              "face": "smile",
+              "hold": {
+                "bar": true,
+                "at": "both"
+              }
+            }
+          }
+        ],
+        "text": "Drugi trening ove nedelje.",
+        "sub": "Rutina ostaje."
+      }
+    },
+    {
+      "label": "Vikend",
+      "left": {
+        "tag": "5x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "cheers",
+              "x": 10,
+              "face": "grin",
+              "belly": true,
+              "hold": {
+                "icon": "tabler-filled:beer",
+                "at": "R",
+                "s": 0.3,
+                "dy": -0.8
+              }
+            }
+          },
+          {
+            "icon": "tabler-filled:pizza",
+            "x": 15.5,
+            "y": 13,
+            "scale": 0.32
+          },
+          {
+            "icon": "tabler-filled:cookie",
+            "x": 20.5,
+            "y": 16.5,
+            "scale": 0.25
+          },
+          {
+            "icon": "tabler-filled:bottle",
+            "x": 21,
+            "y": 8.5,
+            "scale": 0.3
+          }
+        ],
+        "text": "Alkohol, slatkiši...",
+        "sub": "Dijeta je odavno bataljena."
+      },
+      "right": {
+        "tag": "2x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "cheers",
+              "x": 14,
+              "face": "grin",
+              "hold": {
+                "icon": "tabler-filled:beer",
+                "at": "R",
+                "s": 0.3,
+                "dy": -0.8
+              },
+              "flip": true
+            }
+          }
+        ],
+        "text": "Nije se odricao svega,",
+        "sub": "pa se ni ne prejeda."
+      }
+    },
+    {
+      "label": "Sledeća nedelja",
+      "left": {
+        "tag": "5x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "slump",
+              "x": 12,
+              "face": "frown"
+            }
+          }
+        ],
+        "text": "Previše, prebrzo.",
+        "result": "NEUSPEŠNO",
+        "week": "xxxxxxx"
+      },
+      "right": {
+        "tag": "2x nedeljno",
+        "scene": [
+          {
+            "stick": {
+              "pose": "squat",
+              "x": 14,
+              "face": "smile",
+              "hold": {
+                "bar": true,
+                "at": "both"
+              }
+            }
+          }
+        ],
+        "text": "Polako, stabilno.",
+        "result": "USPEŠNO",
+        "week": "1000100"
+      }
+    },
+    {
+      "kind": "end",
+      "bg": "navy",
+      "title": "Jedan odustaje,\n*drugi ostaje.*",
+      "cta": "Napiši RUTINA u DM ili komentar\nza coaching",
+      "footer": false
+    }
+  ],
+  "dayStyle": "box",
+  "dayInk": "navy"
+}

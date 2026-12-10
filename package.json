@@ -1,0 +1,21 @@
+{
+  "name": "routine-king-studio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "highlights": "node rk.mjs preview",
+    "help": "node rk.mjs help"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@tabler/icons": "^3.49.0",
+    "lucide-static": "^1.59.0",
+    "opentype.js": "^2.0.0"
+  }
+}

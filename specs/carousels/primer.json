@@ -1,0 +1,9 @@
+{
+  "id": "primer", "bg": "navy", "alternate": true,
+  "slides": [
+    { "kind": "cover", "title": "Tri navike za bolji san", "subtitle": "Sačuvaj i probaj večeras." },
+    { "label": "Navika 1", "title": "Isti sat za spavanje", "text": "Telo voli ritam. Lezi i ustaj u isto vreme, i vikendom. Posle 7 dana primetićeš razliku." },
+    { "label": "Još dve navike", "title": "Ekran i kofein", "items": ["Telefon van spavaće sobe 30 min pre spavanja.", "Poslednja kafa najkasnije do 14 h.", "Soba hladna, tamna i tiha."] },
+    { "kind": "end", "title": "Tvoj put, tvoj tempo", "subtitle": "Prati @coach_dragi za još malih koraka." }
+  ]
+}
