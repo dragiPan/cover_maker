@@ -12,6 +12,7 @@ import { splitSvgs, splitLintItems } from './lib/templates/split.mjs';
 import { storySvg } from './lib/templates/story.mjs';
 import { chatSvg } from './lib/templates/chat.mjs';
 import { ebookHtml, ebookLint } from './lib/templates/ebook.mjs';
+import { directLinks } from './lib/pdf-links.mjs';
 
 function specFile(arg, folder) {
   if (!arg) throw new Error('Navedi spec fajl, npr. specs/' + folder + '/primer.json');
@@ -183,6 +184,10 @@ switch (cmd) {
     const run = (...a) => execFileSync(exe, ['--headless=new', '--disable-gpu', '--allow-file-access-from-files', '--virtual-time-budget=5000', ...a, pathToFileURL(html).href], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 5e7, timeout: 60000 });
     const dom = run('--dump-dom');
     run('--no-pdf-header-footer', `--print-to-pdf=${pdf}`);
+    // red tabele: ivice strane 56 px = 42 pt, visina reda 72 pt
+    const { bytes, links } = await directLinks(readFileSync(pdf), { hit: { x0: 42, x1: 768, h: 72 }, label: (n) => `${(+n.slice(1)).toLocaleString('de-DE')} kcal` });
+    writeFileSync(pdf, bytes);
+    console.log(`Linkovi: ${links.map((l) => `${l.name.slice(1)} -> str. ${l.page}`).join(', ')}`);
     console.log(`E-book: ${pdf} (${dom.match(/data-pages="(\d+)"/)?.[1]} strana, prelivanje: ${dom.match(/data-overflow="([^"]*)"/)?.[1]})`);
     break;
   }
