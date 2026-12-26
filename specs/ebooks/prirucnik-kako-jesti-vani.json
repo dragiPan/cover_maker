@@ -106,17 +106,6 @@
    "per100": [96, 18, 2.5, 1.5],
    "vege": false
   },
-  "send": {
-   "name": "Ukusno.1 tost sendvič, pileća prsa",
-   "short": "Sendvič",
-   "group": "UH",
-   "stores": ["Univerexport"],
-   "pack": 150,
-   "unit": "g",
-   "per100": [228, 8.7, 29.2, 8],
-   "vege": false,
-   "note": "proveri deklaraciju"
-  },
   "mal": {
    "name": "Sportness bela čokolada i malina",
    "short": "Proteinska štanglica",
@@ -411,7 +400,7 @@
   "500": {
    "main": [
     [["pil", 200], ["plazma", 75]],
-    [["send", 150], ["imp300", 300]],
+    [["pil", 100], ["psi", 55], ["cm250", 250]],
     [["imp300", 300], ["stap", 40], ["badem", 24.0]],
     [["aia", 100], ["cm500", 500], ["ind", 16.0]],
     [["mal", 80], ["bela", 45]],
@@ -441,7 +430,7 @@
   "700": {
    "main": [
     [["imp500", 500], ["gal", 50.0], ["badem", 36.0]],
-    [["send", 150], ["imp300", 300], ["ind", 32.0]],
+    [["pil", 200], ["sok", 330], ["smoki", 70]],
     [["imp300", 300], ["stap", 40], ["smoki", 70]],
     [["pil", 200], ["cm500", 500], ["ind", 32.0]],
     [["pil", 100], ["psi", 110], ["cm250", 250]],
