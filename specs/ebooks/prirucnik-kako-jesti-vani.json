@@ -1,0 +1,502 @@
+{
+ "id": "prirucnik-kako-jesti-vani",
+ "split": [30, 40, 30],
+ "checked": "26. 12. 2026.",
+ "products": {
+  "imp300": {
+   "name": "Imlek Impact protein šejk",
+   "short": "Šejk",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "Lidl", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Medius", "Soul Food"],
+   "pack": 300,
+   "unit": "ml",
+   "per100": [57, 10, 4.1, 0.05],
+   "vege": true
+  },
+  "imp500": {
+   "name": "Imlek Impact protein šejk",
+   "short": "Veliki šejk",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Aroma", "Medius", "Soul Food"],
+   "pack": 500,
+   "unit": "ml",
+   "per100": [61, 10, 5, 0.1],
+   "vege": true
+  },
+  "zb300": {
+   "name": "'z bregov protein napitak",
+   "short": "Šejk",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "SuperVero", "Podunavlje", "Aroma", "Medius", "Soul Food"],
+   "pack": 300,
+   "unit": "ml",
+   "per100": [60, 10, 4.8, 0.2],
+   "vege": true
+  },
+  "zb500": {
+   "name": "'z bregov protein napitak",
+   "short": "Veliki šejk",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "Lidl", "Gomex", "Aman", "PerSu", "Podunavlje", "Aroma"],
+   "pack": 500,
+   "unit": "ml",
+   "per100": [65, 10, 4.9, 0.5],
+   "vege": true
+  },
+  "zott250": {
+   "name": "Zott Protein napitak",
+   "short": "Šejk",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Soul Food"],
+   "pack": 250,
+   "unit": "ml",
+   "per100": [76, 10.8, 5.3, 1.1],
+   "vege": true
+  },
+  "zottpud": {
+   "name": "Zott protein puding",
+   "short": "Puding",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma"],
+   "pack": 200,
+   "unit": "g",
+   "per100": [74, 10, 4.7, 1.5],
+   "vege": true,
+   "spoon": true
+  },
+  "grekhp": {
+   "name": "Grekos High Protein jogurt",
+   "short": "Grčki jogurt",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Soul Food"],
+   "pack": 150,
+   "unit": "g",
+   "per100": [50, 6, 3.2, 1.5],
+   "vege": true,
+   "spoon": true
+  },
+  "oly": {
+   "name": "Olympus grčki jogurt 2%",
+   "short": "Grčki jogurt",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna"],
+   "pack": 150,
+   "unit": "g",
+   "per100": [70, 9, 4, 2],
+   "vege": true,
+   "spoon": true
+  },
+  "pil": {
+   "name": "Ptuj dimljena pileća prsa, narezak",
+   "short": "Pileća prsa",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "SuperVero", "PerSu", "Podunavlje", "Aroma"],
+   "pack": 100,
+   "unit": "g",
+   "per100": [98, 18, 2, 2],
+   "vege": false
+  },
+  "aia": {
+   "name": "AIA ćureća prsa, narezak",
+   "short": "Ćureća prsa",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "SuperVero", "PerSu", "Aroma", "Fortuna"],
+   "pack": 100,
+   "unit": "g",
+   "per100": [96, 18, 2.5, 1.5],
+   "vege": false
+  },
+  "send": {
+   "name": "Ukusno.1 tost sendvič, pileća prsa",
+   "short": "Sendvič",
+   "group": "UH",
+   "stores": ["Univerexport"],
+   "pack": 150,
+   "unit": "g",
+   "per100": [228, 8.7, 29.2, 8],
+   "vege": false,
+   "note": "proveri deklaraciju"
+  },
+  "mal": {
+   "name": "Sportness bela čokolada i malina",
+   "short": "Proteinska štanglica",
+   "group": "P",
+   "stores": ["dm"],
+   "pack": 40,
+   "unit": "g",
+   "per100": [403, 30, 44, 13],
+   "vege": false,
+   "note": "sadrži kolagen"
+  },
+  "crisp": {
+   "name": "Sportness karamela Crisp, 60%",
+   "short": "Proteinska štanglica",
+   "group": "P",
+   "stores": ["dm"],
+   "pack": 45,
+   "unit": "g",
+   "per100": [386, 60, 18, 11],
+   "vege": false,
+   "note": "sadrži kolagen"
+  },
+  "kk": {
+   "name": "Sportness kikiriki i karamela",
+   "short": "Proteinska štanglica",
+   "group": "P",
+   "stores": ["dm"],
+   "pack": 40,
+   "unit": "g",
+   "per100": [372, 33, 27, 17],
+   "vege": false,
+   "note": "sadrži kolagen"
+  },
+  "psi": {
+   "name": "Proteini.si protein bar",
+   "short": "Proteinska štanglica",
+   "group": "P",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Mikromarket", "SuperVero", "PerSu", "Aroma", "Fortuna", "Medius", "Soul Food", "dm"],
+   "pack": 55,
+   "unit": "g",
+   "per100": [422, 22.8, 43.5, 16.5],
+   "vege": true
+  },
+  "goon": {
+   "name": "GO ON protein bar, kakao",
+   "short": "Proteinska štanglica",
+   "group": "P",
+   "stores": ["dm"],
+   "pack": 50,
+   "unit": "g",
+   "per100": [416, 20, 44, 17],
+   "vege": true
+  },
+  "cm250": {
+   "name": "Moja Kravica čokoladno mleko",
+   "short": "Čokoladno mleko",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Lidl", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Medius", "Soul Food"],
+   "pack": 250,
+   "unit": "ml",
+   "per100": [62, 3.3, 10, 1],
+   "vege": true
+  },
+  "cm300": {
+   "name": "Moja Kravica čokoladno mleko",
+   "short": "Čokoladno mleko",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Medius", "Soul Food"],
+   "pack": 300,
+   "unit": "ml",
+   "per100": [62, 3.3, 10, 1],
+   "vege": true
+  },
+  "cm500": {
+   "name": "Moja Kravica čokoladno mleko",
+   "short": "Čokoladno mleko",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Soul Food"],
+   "pack": 500,
+   "unit": "ml",
+   "per100": [62, 3.3, 10, 1],
+   "vege": true
+  },
+  "banana": {
+   "name": "Banana",
+   "short": "Banana",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Lidl", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Medius", "Soul Food"],
+   "pack": 120,
+   "unit": "kom",
+   "per100": [89, 1.1, 20.2, 0.3],
+   "vege": true,
+   "where": "svi marketi"
+  },
+  "urme": {
+   "name": "Suve urme",
+   "short": "Urme",
+   "group": "UH",
+   "stores": ["Idea", "SuperVero", "Aroma", "Mikromarket", "Medius", "dm", "zdrava hrana"],
+   "pack": 7.5,
+   "unit": "broj",
+   "per100": [326, 2.1, 75, 0.3],
+   "vege": true,
+   "pit": 1.13,
+   "show": 4
+  },
+  "perece": {
+   "name": "Elephant slane perece",
+   "short": "Perece",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Lidl", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Soul Food"],
+   "pack": 80,
+   "unit": "g",
+   "per100": [416, 9, 72, 9.2],
+   "vege": true
+  },
+  "plazma": {
+   "name": "Plazma keks",
+   "short": "Plazma",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Medius", "Soul Food"],
+   "pack": 75,
+   "unit": "g",
+   "per100": [430, 11, 68, 12],
+   "vege": true
+  },
+  "stap": {
+   "name": "Prima slani štapići",
+   "short": "Štapići",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Soul Food"],
+   "pack": 40,
+   "unit": "g",
+   "per100": [418, 11.4, 75, 8],
+   "vege": true
+  },
+  "gal": {
+   "name": "Benlian pirinčane galete",
+   "short": "Pirinčane galete",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Fortuna", "Soul Food", "dm"],
+   "pack": 100,
+   "unit": "g",
+   "per100": [386, 7.9, 82.9, 1.9],
+   "vege": true
+  },
+  "tak": {
+   "name": "Tak Multigrain Nordic kreker",
+   "short": "Krekeri",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Medius"],
+   "pack": 125,
+   "unit": "g",
+   "per100": [468, 11, 59, 21],
+   "vege": true
+  },
+  "sok": {
+   "name": "Fructal 100% pomorandža",
+   "short": "Sok",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Fortuna"],
+   "pack": 330,
+   "unit": "ml",
+   "per100": [44, 0.9, 9.2, 0],
+   "vege": true
+  },
+  "jog": {
+   "name": "Jogood voćni jogurt, višnja",
+   "short": "Voćni jogurt",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Medius"],
+   "pack": 330,
+   "unit": "g",
+   "per100": [64, 2.7, 11.8, 0.6],
+   "vege": true
+  },
+  "galk": {
+   "name": "dmBio kukuruzne galete",
+   "short": "Kukuruzne galete",
+   "group": "UH",
+   "stores": ["dm"],
+   "pack": 110,
+   "unit": "g",
+   "per100": [382, 7, 85, 1.4],
+   "vege": true
+  },
+  "spel": {
+   "name": "dmBio krekeri od spelte",
+   "short": "Krekeri",
+   "group": "UH",
+   "stores": ["dm"],
+   "pack": 100,
+   "unit": "g",
+   "per100": [426, 14, 61, 12],
+   "vege": true
+  },
+  "pire": {
+   "name": "Fruvita voćni pire",
+   "short": "Voćni pire",
+   "group": "UH",
+   "stores": ["dm"],
+   "pack": 180,
+   "unit": "g",
+   "per100": [71, 0.7, 16, 0],
+   "vege": true
+  },
+  "badem": {
+   "name": "Badem",
+   "short": "Badem",
+   "group": "M",
+   "stores": ["Idea", "Maxi", "Univerexport", "Aman", "Mikromarket", "SuperVero", "PerSu", "Aroma", "dm"],
+   "pack": 1.2,
+   "unit": "broj",
+   "per100": [624, 22, 5.4, 54],
+   "vege": true,
+   "show": 25
+  },
+  "ind": {
+   "name": "Indijski orah",
+   "short": "Indijski orah",
+   "group": "M",
+   "stores": ["Idea", "Maxi", "Univerexport", "Aman", "Mikromarket", "SuperVero", "PerSu", "Aroma", "Medius", "Soul Food", "dm"],
+   "pack": 1.6,
+   "unit": "broj",
+   "per100": [603, 20, 22, 47],
+   "vege": true,
+   "show": 20
+  },
+  "mix": {
+   "name": "Jumbo Protein mix",
+   "short": "Protein mix",
+   "group": "M",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Aman", "SuperVero", "PerSu", "Aroma", "Fortuna"],
+   "pack": 75,
+   "unit": "g",
+   "per100": [578, 31, 9.1, 45],
+   "vege": true
+  },
+  "smoki": {
+   "name": "Protein Smoki",
+   "short": "Smoki",
+   "group": "UH",
+   "stores": ["Idea", "Maxi", "Univerexport", "Gomex", "Aman", "Mikromarket", "SuperVero", "PerSu", "Podunavlje", "Aroma", "Fortuna", "Medius", "Soul Food"],
+   "pack": 70,
+   "unit": "g",
+   "per100": [512, 20, 37, 30],
+   "vege": true
+  },
+  "bela": {
+   "name": "Sportness 50% protein bar",
+   "short": "Proteinska štanglica",
+   "group": "P",
+   "stores": ["dm"],
+   "pack": 45,
+   "unit": "g",
+   "per100": [363, 50, 27, 10],
+   "vege": false,
+   "note": "sadrži kolagen"
+  }
+ },
+ "levels": {
+  "300": {
+   "main": [
+    [["pil", 100], ["banana", 120], ["ind", 16.0]],
+    [["aia", 100], ["urme", 30.0], ["badem", 18.0]],
+    [["mal", 40], ["kk", 40]],
+    [["goon", 50], ["oly", 150]],
+    [["zottpud", 200], ["banana", 120], ["badem", 7.2]],
+    [["pil", 100], ["stap", 40], ["ind", 8.0]]
+   ],
+   "vege": [
+    [["zott250", 250], ["urme", 15.0], ["badem", 12.0]],
+    [["grekhp", 300], ["banana", 120], ["badem", 7.2]],
+    [["psi", 55], ["grekhp", 150]]
+   ]
+  },
+  "400": {
+   "main": [
+    [["bela", 45], ["cm300", 300], ["badem", 9.6]],
+    [["pil", 100], ["cm300", 300], ["ind", 16.0]],
+    [["aia", 100], ["jog", 330], ["badem", 18.0]],
+    [["zott250", 250], ["banana", 120], ["badem", 18.0]],
+    [["kk", 80], ["urme", 30.0]],
+    [["imp300", 300], ["urme", 30.0], ["ind", 24.0]]
+   ],
+   "vege": [
+    [["psi", 55], ["grekhp", 300]],
+    [["zottpud", 200], ["cm250", 250], ["ind", 16.0]],
+    [["oly", 300], ["banana", 120], ["ind", 16.0]]
+   ]
+  },
+  "500": {
+   "main": [
+    [["pil", 200], ["plazma", 75]],
+    [["send", 150], ["imp300", 300]],
+    [["imp300", 300], ["stap", 40], ["badem", 24.0]],
+    [["aia", 100], ["cm500", 500], ["ind", 16.0]],
+    [["mal", 80], ["bela", 45]],
+    [["imp300", 300], ["sok", 330], ["ind", 32.0]]
+   ],
+   "vege": [
+    [["zott250", 250], ["cm250", 250], ["ind", 24.0]],
+    [["zottpud", 200], ["jog", 330], ["ind", 24.0]],
+    [["oly", 300], ["cm300", 300], ["ind", 16.0]]
+   ]
+  },
+  "600": {
+   "main": [
+    [["bela", 45], ["cm500", 500], ["badem", 20.4]],
+    [["pil", 200], ["banana", 240], ["ind", 32.0]],
+    [["imp300", 300], ["gal", 50.0], ["ind", 40.0]],
+    [["imp300", 300], ["banana", 240], ["badem", 36.0]],
+    [["pil", 200], ["plazma", 75], ["badem", 12.0]],
+    [["crisp", 45], ["spel", 100]]
+   ],
+   "vege": [
+    [["psi", 110], ["zottpud", 200]],
+    [["zott250", 250], ["jog", 330], ["ind", 32.0]],
+    [["grekhp", 300], ["cm500", 500], ["ind", 24.0]]
+   ]
+  },
+  "700": {
+   "main": [
+    [["imp500", 500], ["gal", 50.0], ["badem", 36.0]],
+    [["send", 150], ["imp300", 300], ["ind", 32.0]],
+    [["imp300", 300], ["stap", 40], ["smoki", 70]],
+    [["pil", 200], ["cm500", 500], ["ind", 32.0]],
+    [["pil", 100], ["psi", 110], ["cm250", 250]],
+    [["aia", 200], ["perece", 80], ["ind", 24.0]]
+   ],
+   "vege": [
+    [["zott250", 250], ["cm500", 500], ["ind", 32.0]],
+    [["psi", 110], ["oly", 300]],
+    [["imp500", 500], ["cm250", 250], ["ind", 40.0]]
+   ]
+  },
+  "800": {
+   "main": [
+    [["imp500", 500], ["plazma", 75], ["badem", 30.0]],
+    [["pil", 200], ["banana", 240], ["smoki", 70]],
+    [["imp300", 300], ["cm500", 500], ["smoki", 70]],
+    [["zb500", 500], ["banana", 120], ["smoki", 70]],
+    [["pil", 200], ["psi", 110], ["stap", 40]],
+    [["bela", 90], ["psi", 110]]
+   ],
+   "vege": [
+    [["imp500", 500], ["perece", 80], ["badem", 30.0]],
+    [["zott250", 500], ["plazma", 75], ["ind", 16.0]],
+    [["psi", 110], ["grekhp", 300], ["cm300", 300]]
+   ]
+  },
+  "900": {
+   "main": [
+    [["zb500", 500], ["tak", 125]],
+    [["imp500", 500], ["plazma", 75], ["ind", 40.0]],
+    [["zott250", 500], ["perece", 80], ["badem", 30.0]],
+    [["pil", 200], ["cm500", 500], ["smoki", 70]],
+    [["imp500", 500], ["psi", 55], ["smoki", 70]],
+    [["aia", 100], ["zott250", 250], ["tak", 125]]
+   ],
+   "vege": [
+    [["imp500", 500], ["perece", 80], ["ind", 40.0]],
+    [["zott250", 500], ["plazma", 75], ["ind", 32.0]],
+    [["psi", 110], ["oly", 300], ["cm300", 300]]
+   ]
+  },
+  "1000": {
+   "main": [
+    [["imp500", 500], ["urme", 82.5], ["mix", 75]],
+    [["bela", 90], ["cm500", 500], ["smoki", 70]],
+    [["zb500", 500], ["plazma", 75], ["smoki", 70]],
+    [["pil", 200], ["psi", 110], ["perece", 80]],
+    [["imp500", 500], ["pil", 100], ["tak", 125]],
+    [["zott250", 500], ["psi", 110], ["stap", 40]]
+   ],
+   "vege": [
+    [["zott250", 500], ["tak", 125]],
+    [["zott250", 250], ["oly", 300], ["tak", 125]],
+    [["imp300", 600], ["plazma", 75], ["smoki", 70]]
+   ]
+  }
+ }
+}

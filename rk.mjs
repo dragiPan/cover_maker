@@ -10,6 +10,8 @@ import { highlightSvg } from './lib/templates/highlight.mjs';
 import { reelsSvg, carouselSvgs, lint } from './lib/templates/social.mjs';
 import { splitSvgs, splitLintItems } from './lib/templates/split.mjs';
 import { storySvg } from './lib/templates/story.mjs';
+import { chatSvg } from './lib/templates/chat.mjs';
+import { ebookHtml, ebookLint } from './lib/templates/ebook.mjs';
 
 function specFile(arg, folder) {
   if (!arg) throw new Error('Navedi spec fajl, npr. specs/' + folder + '/primer.json');
@@ -113,6 +115,8 @@ Routine King Studio
   node rk.mjs reels <spec>              reels cover iz specs/reels/<spec>.json -> output/reels
   node rk.mjs carousel <spec>           karusel iz specs/carousels/<spec>.json -> output/carousels/<id>
   node rk.mjs story <spec>              IG story sa snimcima ekrana u kartici iz specs/stories/<spec>.json -> output/stories
+  node rk.mjs chat <spec>               objava kao WhatsApp chat iz specs/chats/<spec>.json -> output/chats
+  node rk.mjs ebook <spec>              PDF prirucnik za telefon iz specs/ebooks/<spec>.json -> output/ebooks
   node rk.mjs split <spec>             split-screen karusel (levo bez rutine, desno rutina) iz specs/carousels/<spec>.json
   node rk.mjs poses                     pregled stick poza za split karusel -> output/_proba/stick-poze.png
   node rk.mjs crowns                    pregled kandidata za krunu iz brand/crowns-candidates -> output/_proba/krune-kandidati.png
@@ -152,6 +156,34 @@ switch (cmd) {
     console.log(`Story: ${f} (razmera snimaka ${k.toFixed(2)})`);
     // pregled: linije = zone koje pokriva Instagram (gore profil, dole polje za odgovor)
     sheet([f], path.join(OUT, 'stories', `_pregled-${spec.id}.png`), { thumbW: 540, guides: { W: 1080, H: 1920, safeH: 1420 } });
+    break;
+  }
+  case 'chat': {
+    const spec = specFile(args[0], 'chats');
+    warnLint(spec);
+    const f = path.join(OUT, 'chats', `${spec.id}.png`);
+    const { svg, k } = chatSvg(spec);
+    save(f, svg);
+    console.log(`Chat: ${f} (razmera slova ${k.toFixed(2)})`);
+    sheet([f], path.join(OUT, 'chats', `_pregled-${spec.id}.png`), { thumbW: 800 });
+    break;
+  }
+  case 'ebook': {
+    // HTML -> PDF preko Edge/Chrome (tekst ostaje ziv, linkovi rade)
+    const { execFileSync } = await import('node:child_process');
+    const { pathToFileURL } = await import('node:url');
+    const spec = specFile(args[0], 'ebooks');
+    const w = ebookLint(spec);
+    if (w.length) console.log(`UPOZORENJA:\n - ${w.join('\n - ')}`);
+    const dir = path.join(OUT, 'ebooks'), html = path.join(dir, `_${spec.id}.html`), pdf = path.join(dir, `${spec.id}.pdf`);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(html, ebookHtml(spec));
+    const exe = [process.env.RK_BROWSER, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'].find((f) => f && existsSync(f));
+    if (!exe) throw new Error('Potreban je Chrome ili Edge (ili RK_BROWSER=putanja).');
+    const run = (...a) => execFileSync(exe, ['--headless=new', '--disable-gpu', '--allow-file-access-from-files', '--virtual-time-budget=5000', ...a, pathToFileURL(html).href], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 5e7, timeout: 60000 });
+    const dom = run('--dump-dom');
+    run('--no-pdf-header-footer', `--print-to-pdf=${pdf}`);
+    console.log(`E-book: ${pdf} (${dom.match(/data-pages="(\d+)"/)?.[1]} strana, prelivanje: ${dom.match(/data-overflow="([^"]*)"/)?.[1]})`);
     break;
   }
   case 'carousel': {
