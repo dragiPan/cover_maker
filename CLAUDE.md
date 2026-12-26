@@ -20,7 +20,7 @@ Vlasnik pise na srpskom (latinica, ekavica); odgovaraj tako.
 | `node rk.mjs reels <ime>` | `specs/reels/<ime>.json` -> `output/reels/` + pregled sa sigurnom zonom 1080x1440 |
 | `node rk.mjs story <ime>` | IG story 1080x1920 sa snimcima ekrana u krem kartici: `specs/stories/<ime>.json` -> `output/stories/` + pregled (linije = zone koje pokriva IG, po 250 px gore i dole); sablon `lib/templates/story.mjs` |
 | `node rk.mjs chat <ime>` | objava 1080x1350 kao WhatsApp chat (kontakt sa profilnom šalje poruke): `specs/chats/<ime>.json` -> `output/chats/` + pregled; sablon `lib/templates/chat.mjs` |
-| `node rk.mjs ebook <ime>` | PDF priručnik za telefon (1080x1920, živ tekst, linkovi): `specs/ebooks/<ime>.json` -> `output/ebooks/<id>.pdf`; sablon `lib/templates/ebook.mjs`; treba Chrome ili Edge |
+| `node rk.mjs ebook <ime>` | PDF priručnik za telefon (1080x1920, živ tekst, linkovi): `specs/ebooks/<ime>.json` -> `output/ebooks/<id>.pdf` + web verzija `web/<id>.html` (ide na git); sablon `lib/templates/ebook.mjs`; treba Chrome ili Edge |
 | `node rk.mjs split <ime>` | split-screen (comparison) karusel: `specs/carousels/<ime>.json` -> `output/carousels/<id>/`; sablon `lib/templates/split.mjs` |
 | `node rk.mjs poses` | pregled svih stick poza (`lib/stick.mjs`) -> `output/_proba/stick-poze.png` |
 | `node rk.mjs carousel <ime>` | `specs/carousels/<ime>.json` -> `output/carousels/<id>/01.png...` + `_pregled.png` |
@@ -45,6 +45,7 @@ Vlasnik pise na srpskom (latinica, ekavica); odgovaraj tako.
 - Radnje na kartici su pilule (vlasnik): svetle = bilo koja od njih, navy = obavezna, „+“ = treba i druga radnja, „ili“ = drugi način. Najviše 4 glavna lanca pa „...“ (redosled = redosled u `stores`). Uvek imena radnji, nikad „bilo koji market“; napomena da pogledaju i radnju u svom gradu stoji samo na strani „Kako se koristi“. Urme: isti broj komada sa i bez koštice, oba grama pišu uz naziv.
 - Strane nivoa nemaju podnaslov „Cilj: ...“ (već je u tabeli); „Bez mesa i ribe“ je zlatna oznaka desno od kalorija. Ti obroci imaju mlečne proizvode: nisu veganski ni posni, ne označavati ih tako.
 - Linkovi u tabeli: `lib/pdf-links.mjs` posle rendera pretvara Chrome-ova imenovana odredišta (ne rade na telefonu) u direktan skok na CELU prvu stranu tih kalorija (`/Fit`, ne pozicija naslova); dodir radi na celom redu; tu je i sadržaj (bookmarks). Izlaz `Linkovi: 300 -> str. 4, ...` mora da ima svih 8.
+- Web verzija (`lib/ebook-web.mjs`): isti sadržaj u jednom HTML fajlu za browser, jer pregled PDF-a u Google Drive-u na Androidu ne prati linkove. Ne menjati `web/*.html` ručno, pravi ga komanda `ebook`.
 - **Zabranjeno u receptima:** skyr, sir, tofu, tunjevina, sardina, humus, hleb, tortilje, kukuruz, orah, Barebells, pekara, mikrotalasna, instant ovsena kaša. Orašasti samo kikiriki, badem, indijski. Sendviči izbačeni (Ukusno.1 se teško nalazi). Puding i grčki jogurt mogu (kašika).
 - Pohvaljeni recepti, ne dirati: Sportness 50% + čokoladno mleko 500 ml + badem (600), Impact 500 ml + urme + Jumbo Protein mix (1000).
 - Radnje po barkodu: zvanični cenovnici lanaca na data.gov.rs (Gala i DIS nisu nađeni). `vege:true` samo kad je sastav proveren: Sportness sadrži kolagen/želatin; Imlek i 'z bregov puding nisu potvrđeni.
@@ -67,6 +68,7 @@ lib/                     kod: brand.mjs (boje, kruna), icons.mjs (lucide, tabler
 tools/                   pomocni alati: profilna.py, izrez.py, ai_paths.py, eps_shapes.mjs, models/ (YuNet lice)
 brand/                   tokens.json, routine-king-kruna.svg (kanonska), fonts/, icons/ (lokalna biblioteka + LICENSE),
                          figures/ (klijent lik), crowns-candidates/ (16 kandidata + stara kruna), archive/
+web/                     web verzije e-bookova (HTML, na gitu)
 specs/                   ulazi: highlights.json, carousels/*.json, reels/*.json, stories/*.json, chats/*.json, ebooks/*.json (primer-* su sabloni za kopiranje)
 assets/                  SIROVI MATERIJALI OD VLASNIKA (nikad ne brisati)
   paketi/krune/          OL06ZE0.jpg + OL06ZE1.eps (paket 16 kruna; kruna 4 = kanonska)

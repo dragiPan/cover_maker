@@ -13,6 +13,7 @@ import { storySvg } from './lib/templates/story.mjs';
 import { chatSvg } from './lib/templates/chat.mjs';
 import { ebookHtml, ebookLint } from './lib/templates/ebook.mjs';
 import { directLinks } from './lib/pdf-links.mjs';
+import { ebookWeb } from './lib/ebook-web.mjs';
 
 function specFile(arg, folder) {
   if (!arg) throw new Error('Navedi spec fajl, npr. specs/' + folder + '/primer.json');
@@ -187,6 +188,10 @@ switch (cmd) {
     // red tabele: ivice strane 56 px = 42 pt, visina reda 72 pt
     const { bytes, links } = await directLinks(readFileSync(pdf), { hit: { x0: 42, x1: 768, h: 72 }, label: (n) => `${(+n.slice(1)).toLocaleString('de-DE')} kcal` });
     writeFileSync(pdf, bytes);
+    const web = rel('web', `${spec.id}.html`);
+    mkdirSync(path.dirname(web), { recursive: true });
+    writeFileSync(web, await ebookWeb(readFileSync(html, 'utf8'), tokens.colors?.cream?.hex ?? tokens.colors?.cream ?? '#F6F1E7'));
+    console.log(`Web: ${web}`);
     console.log(`Linkovi: ${links.map((l) => `${l.name.slice(1)} -> str. ${l.page}`).join(', ')}`);
     console.log(`E-book: ${pdf} (${dom.match(/data-pages="(\d+)"/)?.[1]} strana, prelivanje: ${dom.match(/data-overflow="([^"]*)"/)?.[1]})`);
     break;
